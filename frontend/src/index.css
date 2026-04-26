@@ -1,0 +1,218 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+:root {
+color-scheme: dark;
+
+
+/* 🔥 Core palette (premium dark, not flat gray) */
+--bg-canvas: #0b0f14;
+--bg-subtle: #11161c;
+--bg-elevated: #161b22;
+
+--surface-border: rgba(255, 255, 255, 0.05);
+
+--text-strong: #e6edf3;
+--text-muted: #9aa4af;
+
+
+}
+
+html,
+body,
+#root {
+min-height: 100%;
+}
+
+body {
+margin: 0;
+background-color: var(--bg-canvas);
+color: var(--text-strong);
+
+
+font-family:
+  "Segoe UI",
+  "Inter",
+  ui-sans-serif,
+  system-ui,
+  -apple-system,
+  BlinkMacSystemFont,
+  sans-serif;
+
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+
+
+}
+
+#root {
+background-color: transparent;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+/* ✅ Typography improvement */
+p {
+color: var(--text-muted);
+line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+color: var(--text-strong);
+letter-spacing: -0.01em;
+}
+
+/* ✅ Scrollbar (cleaner, premium) */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.12) transparent;
+  }
+
+*::-webkit-scrollbar {
+width: 10px;
+height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+border: 2px solid transparent;
+border-radius: 9999px;
+background: rgba(255, 255, 255, 0.12);
+background-clip: padding-box;
+}
+
+::selection {
+background: rgba(255, 255, 255, 0.15);
+color: #ffffff;
+}
+
+button,
+input,
+textarea {
+transition:
+transform 160ms ease,
+background-color 160ms ease,
+border-color 160ms ease,
+box-shadow 160ms ease,
+color 160ms ease,
+opacity 160ms ease;
+}
+}
+
+@layer components {
+/* 🔥 Main surface (BIG improvement) */
+.ui-surface {
+background-color: var(--bg-subtle);
+border: 1px solid var(--surface-border);
+border-radius: 12px;
+
+
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+transition:
+  transform 180ms ease,
+  border-color 180ms ease,
+  background-color 180ms ease,
+  box-shadow 180ms ease;
+
+
+}
+
+.ui-surface:hover {
+border-color: rgba(255, 255, 255, 0.08);
+box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* Button press feel */
+.ui-press:hover:not(:disabled) {
+transform: translateY(-1px);
+}
+
+.ui-press:active:not(:disabled) {
+transform: translateY(0) scale(0.985);
+}
+
+/* Focus ring */
+.ui-focus:focus-visible {
+outline: none;
+border-color: rgba(255, 255, 255, 0.12);
+box-shadow:
+0 0 0 2px rgba(255, 255, 255, 0.08),
+0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* Subtle spacing helper */
+.section {
+margin-top: 24px;
+}
+
+/* Animations (reduced “AI feel”) */
+.ui-fade-in {
+animation: ui-fade-in 220ms ease-out both;
+}
+
+.ui-rise-in {
+animation: ui-rise-in 240ms ease-out both;
+}
+
+.ui-pulse-soft {
+animation: ui-pulse-soft 1.8s ease-in-out infinite;
+}
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+html {
+scroll-behavior: auto;
+}
+
+*,
+*::before,
+*::after {
+animation: none !important;
+transition-duration: 0.01ms !important;
+scroll-behavior: auto !important;
+}
+}
+
+/* Keyframes */
+@keyframes ui-fade-in {
+from {
+opacity: 0;
+}
+to {
+opacity: 1;
+}
+}
+
+@keyframes ui-rise-in {
+from {
+opacity: 0;
+transform: translateY(8px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@keyframes ui-pulse-soft {
+0%,
+100% {
+box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.04);
+}
+
+50% {
+box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.02);
+}
+}

@@ -1,0 +1,44 @@
+{
+  "codex-smoketest-3836bd70@example.com": {
+    "id": "b0e3c858-0d95-49d6-a3ea-b94939f279a7",
+    "email": "codex-smoketest-3836bd70@example.com",
+    "password_hash": "c7241e5884fc458c7063af869ba2c5bdeb03b17b85d9bef915b7174080355b43",
+    "salt": "3a1f1aac9d6d7440cd0af3bb9374cb28",
+    "created_at": "2026-03-21T21:57:03.372973+00:00"
+  },
+  "codex-smoketest-bc54f6cb@example.com": {
+    "id": "b9006ca5-594c-49bb-9947-3f6ebe454989",
+    "email": "codex-smoketest-bc54f6cb@example.com",
+    "password_hash": "79518b28d4b50adb4fe5517d0fb6e37ab06f0e19bd2f1e158dd3363f42fab47c",
+    "salt": "ddc4549ac6a32c1d9526c48088c2906b",
+    "created_at": "2026-03-21T21:57:40.746474+00:00"
+  },
+  "codex-smoketest-f198524f@example.com": {
+    "id": "c1f29811-dd9b-47c9-ad4b-761a1628b287",
+    "email": "codex-smoketest-f198524f@example.com",
+    "password_hash": "1c4abb6047d498a279da0bc5937e97e9f686b14490f1a7909e619105da98147c",
+    "salt": "de1b5a9f6c0955e299a489552c8e4b07",
+    "created_at": "2026-03-21T21:57:57.947669+00:00"
+  },
+  "eshaanmishra304@gmail.com": {
+    "id": "109befc9-781e-467b-9b0a-74a1e7466546",
+    "email": "eshaanmishra304@gmail.com",
+    "password_hash": "6f495fdfee8318e0506b46432f46d272d54423092d3bd404fc88dd917dfacc71",
+    "salt": "f927bbf0bc9d2d19e205776349409786",
+    "created_at": "2026-03-21T22:00:08.195941+00:00"
+  },
+  "codex-cm-0c312592@example.com": {
+    "id": "f93886fa-d3de-4116-ba56-e405571556a6",
+    "email": "codex-cm-0c312592@example.com",
+    "password_hash": "00e1c5390e63acf779555fdf3eb099ddfb5a134974fc2d8245e653ca7ce1d25f",
+    "salt": "776d93a4332c9630edebbc1bb4fad206",
+    "created_at": "2026-03-21T22:09:47.552200+00:00"
+  },
+  "codex-switch-bd7b489e@example.com": {
+    "id": "cf323b85-e115-4138-bd3d-a098304892a3",
+    "email": "codex-switch-bd7b489e@example.com",
+    "password_hash": "dfd7401c0ab7e0262f92edabec9b4c7cbc89f206bfa89c057e9d804638fe5d12",
+    "salt": "b3be0d5fa5a288d76a92c62909dd7857",
+    "created_at": "2026-03-21T22:20:20.883602+00:00"
+  }
+}

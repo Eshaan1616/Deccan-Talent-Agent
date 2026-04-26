@@ -1,0 +1,460 @@
+{
+  "6415aa25-430a-4ea8-8fe6-c492dd625f70": {
+    "id": "6415aa25-430a-4ea8-8fe6-c492dd625f70",
+    "user_id": null,
+    "created_at": "2026-03-21T21:18:58.155291+00:00",
+    "updated_at": "2026-03-21T21:19:39.234556+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which licenses are mentioned in this document?",
+        "question": null,
+        "answer": null,
+        "confidence": null,
+        "confidence_reason": "",
+        "sources": [],
+        "requires_escalation": false,
+        "retrieval_score": 0.0,
+        "evidence_chunks": []
+      },
+      {
+        "role": "assistant",
+        "content": "Licenses mentioned:\n- Document Object Model----------------------------- DOM W3C License\n- Creative Commons Attribution 4.0 International Public License\n- MIT License",
+        "question": "Which licenses are mentioned in this document?",
+        "answer": "Licenses mentioned:\n- Document Object Model----------------------------- DOM W3C License\n- Creative Commons Attribution 4.0 International Public License\n- MIT License",
+        "confidence": "high",
+        "confidence_reason": "Strong match with multiple supporting chunks.",
+        "sources": [
+          "ThirdPartyNoticeText.txt"
+        ],
+        "requires_escalation": false,
+        "retrieval_score": 0.6333,
+        "evidence_chunks": [
+          {
+            "text": "-------------------Document Object Model----------------------------- DOM\n\nW3C License\nThis work is being provided by the copyright holders under the following license.\nBy obtaining and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions.\nPermission to copy, modify, and distribute this work, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the work or portions thereof, including modifications:\n* The full text of this NOTICE in a location viewable to users of the redistributed or derivative work.\n* Any pre-existing intellectual property disclaimers, notices, or terms and conditions. If none exist, the W3C Software and Document Short Notice should be included.\n* Notice of any changes or modifications, through a copyright statement on the new code or document such as \"This software or document includes material copied from or derived\nfrom [title and URI of the W3C document]. Copyright © [YEAR] W3C® (MIT, ERCIM, Keio, Beihang).\"\nDisclaimers\nTHIS WORK IS PROVIDED \"AS IS,\" AND COPYRIGHT HOLDERS MAKE NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE OR DOCUMENT WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.\nCOPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENT.\nThe name and trademarks of copyright holders may NOT be used in advertising or publicity pertaining to the work without specific, written prior permission.\nTitle to copyright in this work will at all times remain with copyright holders.",
+            "snippet": "-------------------Document Object Model----------------------------- DOM W3C License This work is being provided by the copyright holders under the following license. By obtaining and/or copying this work, you (the licensee) agree that you have read, understo...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 12,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.6333
+          },
+          {
+            "text": "--------------------------------------------- Third Party Code Components --------------------------------------------\n\n------------------- DefinitelyTyped -------------------- This file is based on or incorporates material from the projects listed below (collectively \"Third Party Code\"). Microsoft is not the original author of the Third Party Code. The original copyright notice and the license, under which Microsoft received such Third Party Code, are set forth below. Such licenses and notices are provided for informational purposes only. Microsoft, not the third party, licenses the Third Party Code to you under the terms set forth in the EULA for the Microsoft Product. Microsoft reserves all other rights not expressly granted under this agreement, whether by implication, estoppel or otherwise. DefinitelyTyped This project is licensed under the MIT license. Copyrights are respective of each contributor listed at the beginning of each definition file. Provided for Informational Purposes Only",
+            "snippet": "...nd the license, under which Microsoft received such Third Party Code, are set forth below. Such licenses and notices are provided for informational purposes only. Microsoft, not the third party, licenses the Third Party Code to you under the terms set forth in...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 1,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.6327
+          },
+          {
+            "text": "---------\n\nDOM Copyright © 2018 WHATWG (Apple, Google, Mozilla, Microsoft). This work is licensed under a Creative Commons Attribution 4.0 International License: Attribution 4.0 International ======================================================================= Creative Commons Corporation (\"Creative Commons\") is not a law firm and does not provide legal services or legal advice. Distribution of Creative Commons public licenses does not create a lawyer-client or other relationship. Creative Commons makes its licenses and related information available on an \"as-is\" basis. Creative Commons gives no warranties regarding its licenses, any material licensed under their terms and conditions, or any related information. Creative Commons disclaims all liability for damages resulting from their use to the fullest extent possible. Using Creative Commons Public Licenses Creative Commons public licenses provide a standard set of terms and conditions that creators and other rights holders may use to share original works of authorship and other material subject to copyright and certain other rights specified in the public license below. The following considerations are for informational purposes only, are not exhaustive, and do not form part of our licenses. Considerations for licensors: Our public licenses are intended for use by those authorized to give the public permission to use material in ways otherwise restricted by copyright and certain other rights. Our licenses are irrevocable. Licensors should read and understand the terms and conditions of the license they choose before applying it. Licensors should also secure all rights necessary before applying our licenses so that the public can reuse the material as expected. Licensors should clearly mark any material not subject to the license. This includes other CC- licensed material, or material used under an exception or limitation to copyright. More considerations for licensors:",
+            "snippet": "...is licensed under a Creative Commons Attribution 4.0 International License: Attribution 4.0 International ======================================================================= Creative Commons Corporation (\"Creative Commons\") is not a law firm and does not p...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 14,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.5952
+          }
+        ]
+      }
+    ]
+  },
+  "0877c450-f6a7-4e37-ab7d-227e94ecaaef": {
+    "id": "0877c450-f6a7-4e37-ab7d-227e94ecaaef",
+    "user_id": "b0e3c858-0d95-49d6-a3ea-b94939f279a7",
+    "created_at": "2026-03-21T21:57:06.123158+00:00",
+    "updated_at": "2026-03-21T21:57:39.541685+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what licenses are mentioned?",
+        "question": null,
+        "answer": null,
+        "confidence": null,
+        "confidence_reason": "",
+        "sources": [],
+        "requires_escalation": false,
+        "retrieval_score": 0.0,
+        "evidence_chunks": []
+      },
+      {
+        "role": "assistant",
+        "content": "Licenses mentioned:\n- Creative Commons Attribution 4.0 International Public License\n- Informational Purposes Only MIT License\n- W3C Community Contributor License",
+        "question": "what licenses are mentioned?",
+        "answer": "Licenses mentioned:\n- Creative Commons Attribution 4.0 International Public License\n- Informational Purposes Only MIT License\n- W3C Community Contributor License",
+        "confidence": "medium",
+        "confidence_reason": "Moderate match with partial multi-chunk support.",
+        "sources": [
+          "ThirdPartyNoticeText.txt"
+        ],
+        "requires_escalation": false,
+        "retrieval_score": 0.5975,
+        "evidence_chunks": [
+          {
+            "text": "---------\n\nDOM Copyright © 2018 WHATWG (Apple, Google, Mozilla, Microsoft). This work is licensed under a Creative Commons Attribution 4.0 International License: Attribution 4.0 International ======================================================================= Creative Commons Corporation (\"Creative Commons\") is not a law firm and does not provide legal services or legal advice. Distribution of Creative Commons public licenses does not create a lawyer-client or other relationship. Creative Commons makes its licenses and related information available on an \"as-is\" basis. Creative Commons gives no warranties regarding its licenses, any material licensed under their terms and conditions, or any related information. Creative Commons disclaims all liability for damages resulting from their use to the fullest extent possible. Using Creative Commons Public Licenses Creative Commons public licenses provide a standard set of terms and conditions that creators and other rights holders may use to share original works of authorship and other material subject to copyright and certain other rights specified in the public license below. The following considerations are for informational purposes only, are not exhaustive, and do not form part of our licenses. Considerations for licensors: Our public licenses are intended for use by those authorized to give the public permission to use material in ways otherwise restricted by copyright and certain other rights. Our licenses are irrevocable. Licensors should read and understand the terms and conditions of the license they choose before applying it. Licensors should also secure all rights necessary before applying our licenses so that the public can reuse the material as expected. Licensors should clearly mark any material not subject to the license. This includes other CC- licensed material, or material used under an exception or limitation to copyright. More considerations for licensors:",
+            "snippet": "...is licensed under a Creative Commons Attribution 4.0 International License: Attribution 4.0 International ======================================================================= Creative Commons Corporation (\"Creative Commons\") is not a law firm and does not p...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 14,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.5975
+          },
+          {
+            "text": "--------------------------------------------------------------------------------\n\n----------------------Web Background Synchronization------------------------------\n\nWeb Background Synchronization Specification Portions of spec © by W3C",
+            "snippet": "-------------------------------------------------------------------------------- ----------------------Web Background Synchronization------------------------------ Web Background Synchronization Specification Portions of spec © by W3C",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 17,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.1859
+          },
+          {
+            "text": "------------------- DefinitelyTyped -------------------- This file is based on or incorporates material from the projects listed below (collectively \"Third Party Code\"). Microsoft is not the original author of the Third Party Code. The original copyright notice and the license, under which Microsoft received such Third Party Code, are set forth below. Such licenses and notices are provided for informational purposes only. Microsoft, not the third party, licenses the Third Party Code to you under the terms set forth in the EULA for the Microsoft Product. Microsoft reserves all other rights not expressly granted under this agreement, whether by implication, estoppel or otherwise. DefinitelyTyped This project is licensed under the MIT license. Copyrights are respective of each contributor listed at the beginning of each definition file. Provided for Informational Purposes Only\n\nMIT License Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"\"Software\"\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:",
+            "snippet": "...file. Provided for Informational Purposes Only MIT License Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"\"Software\"\"), to deal in the Software without restriction, includ...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 2,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.5398
+          }
+        ]
+      }
+    ]
+  },
+  "97a8845a-4877-4dc1-a9b5-ced4219871d1": {
+    "id": "97a8845a-4877-4dc1-a9b5-ced4219871d1",
+    "user_id": "c1f29811-dd9b-47c9-ad4b-761a1628b287",
+    "created_at": "2026-03-21T21:57:58.057542+00:00",
+    "updated_at": "2026-03-21T21:58:29.223683+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what licenses are mentioned?",
+        "question": null,
+        "answer": null,
+        "confidence": null,
+        "confidence_reason": "",
+        "sources": [],
+        "requires_escalation": false,
+        "retrieval_score": 0.0,
+        "evidence_chunks": []
+      },
+      {
+        "role": "assistant",
+        "content": "Licenses mentioned:\n- Creative Commons Attribution 4.0 International Public License\n- Informational Purposes Only MIT License\n- W3C Community Contributor License",
+        "question": "what licenses are mentioned?",
+        "answer": "Licenses mentioned:\n- Creative Commons Attribution 4.0 International Public License\n- Informational Purposes Only MIT License\n- W3C Community Contributor License",
+        "confidence": "medium",
+        "confidence_reason": "Moderate match with partial multi-chunk support.",
+        "sources": [
+          "ThirdPartyNoticeText.txt"
+        ],
+        "requires_escalation": false,
+        "retrieval_score": 0.5975,
+        "evidence_chunks": [
+          {
+            "text": "---------\n\nDOM Copyright © 2018 WHATWG (Apple, Google, Mozilla, Microsoft). This work is licensed under a Creative Commons Attribution 4.0 International License: Attribution 4.0 International ======================================================================= Creative Commons Corporation (\"Creative Commons\") is not a law firm and does not provide legal services or legal advice. Distribution of Creative Commons public licenses does not create a lawyer-client or other relationship. Creative Commons makes its licenses and related information available on an \"as-is\" basis. Creative Commons gives no warranties regarding its licenses, any material licensed under their terms and conditions, or any related information. Creative Commons disclaims all liability for damages resulting from their use to the fullest extent possible. Using Creative Commons Public Licenses Creative Commons public licenses provide a standard set of terms and conditions that creators and other rights holders may use to share original works of authorship and other material subject to copyright and certain other rights specified in the public license below. The following considerations are for informational purposes only, are not exhaustive, and do not form part of our licenses. Considerations for licensors: Our public licenses are intended for use by those authorized to give the public permission to use material in ways otherwise restricted by copyright and certain other rights. Our licenses are irrevocable. Licensors should read and understand the terms and conditions of the license they choose before applying it. Licensors should also secure all rights necessary before applying our licenses so that the public can reuse the material as expected. Licensors should clearly mark any material not subject to the license. This includes other CC- licensed material, or material used under an exception or limitation to copyright. More considerations for licensors:",
+            "snippet": "...is licensed under a Creative Commons Attribution 4.0 International License: Attribution 4.0 International ======================================================================= Creative Commons Corporation (\"Creative Commons\") is not a law firm and does not p...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 14,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.5975
+          },
+          {
+            "text": "--------------------------------------------------------------------------------\n\n----------------------Web Background Synchronization------------------------------\n\nWeb Background Synchronization Specification Portions of spec © by W3C",
+            "snippet": "-------------------------------------------------------------------------------- ----------------------Web Background Synchronization------------------------------ Web Background Synchronization Specification Portions of spec © by W3C",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 17,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.1859
+          },
+          {
+            "text": "------------------- DefinitelyTyped -------------------- This file is based on or incorporates material from the projects listed below (collectively \"Third Party Code\"). Microsoft is not the original author of the Third Party Code. The original copyright notice and the license, under which Microsoft received such Third Party Code, are set forth below. Such licenses and notices are provided for informational purposes only. Microsoft, not the third party, licenses the Third Party Code to you under the terms set forth in the EULA for the Microsoft Product. Microsoft reserves all other rights not expressly granted under this agreement, whether by implication, estoppel or otherwise. DefinitelyTyped This project is licensed under the MIT license. Copyrights are respective of each contributor listed at the beginning of each definition file. Provided for Informational Purposes Only\n\nMIT License Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"\"Software\"\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:",
+            "snippet": "...file. Provided for Informational Purposes Only MIT License Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"\"Software\"\"), to deal in the Software without restriction, includ...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 2,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.5398
+          }
+        ]
+      }
+    ]
+  },
+  "775620ba-7b6a-4f44-9d8d-5b02e03fedce": {
+    "id": "775620ba-7b6a-4f44-9d8d-5b02e03fedce",
+    "user_id": "109befc9-781e-467b-9b0a-74a1e7466546",
+    "created_at": "2026-03-21T22:11:55.226956+00:00",
+    "updated_at": "2026-03-21T22:12:31.395346+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Summarize the obligations described in the uploaded file.",
+        "question": null,
+        "answer": null,
+        "confidence": null,
+        "confidence_reason": "",
+        "sources": [],
+        "requires_escalation": false,
+        "retrieval_score": 0.0,
+        "evidence_chunks": []
+      },
+      {
+        "role": "assistant",
+        "content": "The obligations described in the uploaded file include: The signatory grants a perpetual, worldwide, non-exclusive, no-charge, royalty-free, copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, distribute, and implement the Specification to the full extent of their copyright interest. The signatory agrees to license their Essential Claims under the W3C Community RF Licensing Requirements, which includes providing a non-assignable, non-sublicensable license to make, have made, use, sell, have sold, offer to sell, import, and distribute and dispose of implementations of the Specification. The signatory also agrees to include an attribution to the Specification in any derivative work made based on the Specification, including the Specification name and version number. The signatory is not required to join the Corresponding Working Group to license their Essential Claims, but must otherwise follow the normal exclusion procedures defined by the W3C Patent Policy. The signatory has no patent disclosure obligations outside of those set forth in Section 6 of the W3C Patent Policy if they do not join the Corresponding Working Group. The signatory must disclose significant relationships that might reasonably be perceived as creating a conflict of interest with their role and notify W3C of any change in their affiliation using W3C-provided mechanisms. The signatory represents and warrants that they are legally entitled to grant the rights and promises set forth in the Agreement and assumes all risk as to implementing or otherwise using the Specification. The signatory is not required to undertake a patent search to satisfy their obligations under Section 3 regarding the transfer, successors in interest, or assignment of Granted Claims.",
+        "question": "Summarize the obligations described in the uploaded file.",
+        "answer": "The obligations described in the uploaded file include: The signatory grants a perpetual, worldwide, non-exclusive, no-charge, royalty-free, copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, distribute, and implement the Specification to the full extent of their copyright interest. The signatory agrees to license their Essential Claims under the W3C Community RF Licensing Requirements, which includes providing a non-assignable, non-sublicensable license to make, have made, use, sell, have sold, offer to sell, import, and distribute and dispose of implementations of the Specification. The signatory also agrees to include an attribution to the Specification in any derivative work made based on the Specification, including the Specification name and version number. The signatory is not required to join the Corresponding Working Group to license their Essential Claims, but must otherwise follow the normal exclusion procedures defined by the W3C Patent Policy. The signatory has no patent disclosure obligations outside of those set forth in Section 6 of the W3C Patent Policy if they do not join the Corresponding Working Group. The signatory must disclose significant relationships that might reasonably be perceived as creating a conflict of interest with their role and notify W3C of any change in their affiliation using W3C-provided mechanisms. The signatory represents and warrants that they are legally entitled to grant the rights and promises set forth in the Agreement and assumes all risk as to implementing or otherwise using the Specification. The signatory is not required to undertake a patent search to satisfy their obligations under Section 3 regarding the transfer, successors in interest, or assignment of Granted Claims.",
+        "confidence": "low",
+        "confidence_reason": "Evidence is relevant, but similarity is still limited.",
+        "sources": [
+          "Durga Sir Java Complete Notes.pdf",
+          "ThirdPartyNoticeText.txt"
+        ],
+        "requires_escalation": false,
+        "retrieval_score": 0.4606,
+        "evidence_chunks": [
+          {
+            "text": "Web Background Synchronization Specification Portions of spec © by W3C\n\nW3C Community Final Specification Agreement\nTo secure commitments from participants for the full text of a Community or Business Group Report, the group may call for voluntary commitments to the following terms; a \"summary\" is available. See also the related \"W3C Community Contributor License Agreement\".\n1. The Purpose of this Agreement.\nThis Agreement sets forth the terms under which I make certain copyright and patent rights available to you for your implementation of the Specification.\nAny other capitalized terms not specifically defined herein have the same meaning as those terms have in the \"W3C Patent Policy\", and if not defined there, in the \"W3C Process Document\".\n2. Copyrights.\n2.1. Copyright Grant. I grant to you a perpetual (for the duration of the applicable copyright), worldwide, non-exclusive, no-charge, royalty-free, copyright license, without any obligation for accounting to me, to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, distribute, and implement the Specification to the full extent of my copyright interest in the Specification.\n2.2. Attribution. As a condition of the copyright grant, you must include an attribution to the Specification in any derivative work you make based on the Specification. That attribution must include, at minimum, the Specification name and version number.\n3. Patents.\n3.1. Patent Licensing Commitment. I agree to license my Essential Claims under the W3C Community RF Licensing Requirements. This requirement includes Essential Claims that I own and any that I have the right to license without obligation of payment or other consideration to an unrelated third party. W3C Community RF Licensing Requirements obligations made concerning the Specification and described in this policy are binding on me for the life of the patents in question and encumber the patents containing Essential Claims, regardless of changes in participation status or W3C Membership. I also agree to license my Essential Claims under the W3C Community RF Licensing Requirements in derivative works of the Specification so long as all normative portions of the Specification are maintained and that this licensing commitment does not extend to any portion of the derivative work that was not included in the Specification.\n3.2. Optional, Additional Patent Grant. In addition to the provisions of Section 3.1, I may also, at my option, make certain intellectual property rights infringed by implementations of the Specification, including Essential Claims, available by providing those terms via the W3C Web site.\n4. No Other Rights. Except as specifically set forth in this Agreement, no other express or implied patent, trademark, copyright, or other property rights are granted under this Agreement, including by implication, waiver, or estoppel.\n5. Antitrust Compliance. I acknowledge that I may compete with other participants, that I am under no obligation to implement the Specification, that each participant is free to develop competing technologies and standards, and that each party is free to license its patent rights to third parties, including for the purpose of enabling competing technologies and standards.\n6. Non-Circumvention. I agree that I will not intentionally take or willfully assist any third party to take any action for the purpose of circumventing my obligations under this Agreement.\n7. Transition to W3C Recommendation Track. The Specification developed by the Project may transition to the W3C Recommendation Track. The W3C Team is responsible for notifying me that a Corresponding Working Group has been chartered. I have no obligation to join the Corresponding Working Group. If the Specification developed by the Project transitions to the W3C Recommendation Track, the following terms apply:\n7.1. If I join the Corresponding Working Group. If I join the Corresponding Working Group, I will be subject to all W3C rules, obligations, licensing commitments, and policies that govern that Corresponding Working Group.\n7.2. If I Do Not Join the Corresponding Working Group.\n7.2.1. Licensing Obligations to Resulting Specification. If I do not join the Corresponding Working Group, I agree to offer patent licenses according to the W3C Royalty-Free licensing requirements described in Section 5 of the W3C Patent Policy for the portions of the Specification included in the resulting Recommendation. This licensing commitment does not extend to any portion of an implementation of the Recommendation that was not included in the Specification. This licensing commitment may not be revoked but may be modified through the exclusion process defined in Section 4 of the W3C Patent Policy. I am not required to join the Corresponding Working Group to exclude patents from the W3C Royalty-Free licensing commitment, but must otherwise follow the normal exclusion procedures defined by the W3C Patent Policy. The W3C Team will notify me of any Call for Exclusion in the Corresponding Working Group as set forth in Section 4.5 of the W3C Patent Policy.\n7.2.2. No Disclosure Obligation. If I do not join the Corresponding Working Group, I have no patent disclosure obligations outside of those set forth in Section 6 of the W3C Patent Policy.\n8. Conflict of Interest. I will disclose significant relationships when those relationships might reasonably be perceived as creating a conflict of interest with my role. I will notify W3C of any change in my affiliation using W3C-provided mechanisms.\n9. Representations, Warranties and Disclaimers. I represent and warrant that I am legally entitled to grant the rights and promises set forth in this Agreement. IN ALL OTHER RESPECTS THE SPECIFICATION IS PROVIDED “AS IS.” The entire risk as to implementing or otherwise using the Specification is assumed by the implementer and user. Except as stated herein, I expressly disclaim any warranties (express, implied, or otherwise), including implied warranties of merchantability, non-infringement, fitness for a particular purpose, or title, related to the Specification. IN NO EVENT WILL ANY PARTY BE LIABLE TO ANY OTHER PARTY FOR LOST PROFITS OR ANY FORM OF INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER FROM ANY CAUSES OF ACTION OF ANY KIND WITH RESPECT TO THIS AGREEMENT, WHETHER BASED ON BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, AND WHETHER OR NOT THE OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. All of my obligations under Section 3 regarding the transfer, successors in interest, or assignment of Granted Claims will be satisfied if I notify the transferee or assignee of any patent that I know contains Granted Claims of the obligations under Section 3. Nothing in this Agreement requires me to undertake a patent search.\n10. Definitions.\n10.1. Agreement. “Agreement” means this W3C Community Final Specification Agreement.\n10.2. Corresponding Working Group. “Corresponding Working Group” is a W3C Working Group that is chartered to develop a Recommendation, as defined in the W3C Process Document, that takes the Specification as an input.\n10.3. Essential Claims. “Essential Claims” shall mean all claims in any patent or patent application in any jurisdiction in the world that would necessarily be infringed by implementation of the Specification. A claim is necessarily infringed hereunder only when it is not possible to avoid infringing it because there is no non-infringing alternative for implementing the normative portions of the Specification. Existence of a non-infringing alternative shall be judged based on the state of the art at the time of the publication of the Specification. The following are expressly excluded from and shall not be deemed to constitute Essential Claims:\n10.3.1. any claims other than as set forth above even if contained in the same patent as Essential Claims; and 10.3.2. claims which would be infringed only by:\nportions of an implementation that are not specified in the normative portions of the Specification, or enabling technologies that may be necessary to make or use any product or portion thereof that complies with the Specification and are not themselves expressly set forth in the Specification (e.g., semiconductor manufacturing technology, compiler technology, object-oriented technology, basic operating system technology, and the like); or the implementation of technology developed elsewhere and merely incorporated by reference in the body of the Specification.\n10.3.3. design patents and design registrations.\nFor purposes of this definition, the normative portions of the Specification shall be deemed to include only architectural and interoperability requirements. Optional features in the RFC 2119 sense are considered normative unless they are specifically identified as informative. Implementation examples or any other material that merely illustrate the requirements of the Specification are informative, rather than normative.\n10.4. I, Me, or My. “I,” “me,” or “my” refers to the signatory.\n10.5 Project. “Project” means the W3C Community Group or Business Group for which I executed this Agreement.\n10.6. Specification. “Specification” means the Specification identified by the Project as the target of this agreement in a call for Final Specification Commitments. W3C shall provide the authoritative mechanisms for the identification of this Specification.\n10.7. W3C Community RF Licensing Requirements. “W3C Community RF Licensing Requirements” license shall mean a non-assignable, non-sublicensable license to make, have made, use, sell, have sold, offer to sell, import, and distribute and dispose of implementations of the Specification that:\n10.7.1. shall be available to all, worldwide, whether or not they are W3C Members;\n10.7.2. shall extend to all Essential Claims owned or controlled by me;\n10.7.3. may be limited to implementations of the Specification, and to what is required by the Specification;\n10.7.4. may be conditioned on a grant of a reciprocal RF license (as defined in this policy) to all Essential Claims owned or controlled by the licensee. A reciprocal license may be required to be available to all, and a reciprocal license may itself be conditioned on a further reciprocal license from all.\n10.7.5. may not be conditioned on payment of royalties, fees or other consideration;\n10.7.6. may be suspended with respect to any licensee when licensor issued by licensee for infringement of claims essential to implement the Specification or any W3C Recommendation;\n10.7.7. may not impose any further conditions or restrictions on the use of any technology, intellectual property rights, or other restrictions on behavior of the licensee, but may include reasonable, customary terms relating to operation or maintenance of the license relationship such as the following: choice of law and dispute resolution;\n10.7.8. shall not be considered accepted by an implementer who manifests an intent not to accept the terms of the W3C Community RF Licensing Requirements license as offered by the licensor.\n10.7.9. The RF license conforming to the requirements in this policy shall be made available by the licensor as long as the Specification is in effect. The term of such license shall be for the life of the patents in question.\nI am encouraged to provide a contact from which licensing information can be obtained and other relevant licensing information. Any such information will be made publicly available.\n10.8. You or Your. “You,” “you,” or “your” means any person or entity who exercises copyright or patent rights granted under this Agreement, and any person that person or entity controls.",
+            "snippet": "...e also the related \"W3C Community Contributor License Agreement\". 1. The Purpose of this Agreement. This Agreement sets forth the terms under which I make certain copyright and patent rights available to you for your implementation of the Specification. Any ot...",
+            "source": "ThirdPartyNoticeText.txt",
+            "chunk_id": 18,
+            "total_chunks": 22,
+            "document_type": "txt",
+            "section_title": null,
+            "score": 0.4606
+          },
+          {
+            "text": "\n\nA java File object can represent a directory also.\n\nExample:\n\nimport java.io.*;\n\nclass FileDemo\n\n{\n\npublic static void main(String[] args)throws IOException\n\n{\n\nFile f=new File(\"cricket123\");\n\nSystem.out.println(f.exists());//false\n\nf.mkdir();\n\nSystem.out.println(f. exists());//true\n\n}\n\n316\n\n}\n\nNote:\n\nin UNIX everything is a file, java “file IO” is based on UNIX operating system hence in java also we can represent both files and directories by File object only.\n\nFile class constructors:\n\n1)\n\nFile f=new File(String name);\n\n\n\nCreates a java File object that represents name of the file or directory.\n\n2)\n\nFile f=new File(String subdirname,String name);\n\n\n\nCreates a File object that represents name of the file or directory present in specified sub directory.\n\n3)\n\nFile f=new File(File subdir,String name);\n\nRequirement:\n\nWrite code to create a file named with demo.txt in current working directory.\n\nProgram:\n\nimport java.io.*;\n\nclass FileDemo\n\n{",
+            "snippet": "...le(String name);  Creates a java File object that represents name of the file or directory. 2) File f=new File(String subdirname,String name);  Creates a File object that represents name of the file or directory present in specified sub directory. 3) File f=...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 345,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": null,
+            "score": 0.3322
+          },
+          {
+            "text": "will be\n\nloaded at the time of import statements in the next line s\n\nof the code whenever we are using a particular class then only corresponding “. class ”\n\nfile will be loaded. Hence it follows “ dynamic loading ”\n\nor “ load - on – demand ”\n\nor “ load - on - fly ” .\n\nStatic import:\n\n\n\nThis concept introduced in 1.5 versions .\n\nAccording to sun static import improves readability of the code but according to worldwide programming exports ( like us )\n\ns tatic\n\n50\n\nimports creates confusion and reduces readability of the code .\n\nHence if there is no spe cific requirement never recommended to use a static import.\n\n1.5 versions new features\n\n1)\n\nFor - E ach\n\n2)\n\nVar - arg\n\n3)\n\nQueue\n\n4)\n\nGenerics\n\n5)\n\nAuto\n\nboxing and A uto\n\nunboxing\n\n6)\n\nCo - varient return types\n\n7)\n\nAnnotations\n\n8)\n\nEnum\n\n9)\n\nStatic import\n\n10)\n\nString builder\n\n",
+            "snippet": "will be loaded at the time of import statements in the next line s of the code whenever we are using a particular class then only corresponding “. class ” file will be loaded. Hence it follows “ dynamic loading ” or “ load - on – demand ” or “ load - on - fly...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 58,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": null,
+            "score": 0.2438
+          }
+        ]
+      }
+    ]
+  },
+  "76d3b74c-c51b-4856-83c5-efb3585be5f0": {
+    "id": "76d3b74c-c51b-4856-83c5-efb3585be5f0",
+    "user_id": "109befc9-781e-467b-9b0a-74a1e7466546",
+    "created_at": "2026-03-21T22:12:59.736673+00:00",
+    "updated_at": "2026-03-21T22:13:21.127844+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What sections seem most relevant to support or compliance review?",
+        "question": null,
+        "answer": null,
+        "confidence": null,
+        "confidence_reason": "",
+        "sources": [],
+        "requires_escalation": false,
+        "retrieval_score": 0.0,
+        "evidence_chunks": []
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the provided excerpts, the most relevant sections seem to be from Social Engg-Updated Unit 1 notes.docx.",
+        "question": "What sections seem most relevant to support or compliance review?",
+        "answer": "Based on the provided excerpts, the most relevant sections seem to be from Social Engg-Updated Unit 1 notes.docx.",
+        "confidence": "low",
+        "confidence_reason": "Evidence is relevant, but similarity is still limited.",
+        "sources": [
+          "Durga Sir Java Complete Notes.pdf",
+          "Social Engg- Updated Unit 1 notes.docx"
+        ],
+        "requires_escalation": true,
+        "retrieval_score": 0.3769,
+        "evidence_chunks": [
+          {
+            "text": "Customer: \"Oh, thank you for being honest and letting me know! I appreciate your integrity.\"\n\nIn this situation, you demonstrate integrity by admitting your mistake and rectifying it, even though it could have easily gone unnoticed. Acting with integrity means upholding moral and ethical values, being accountable for your actions, and doing what is right, even when it's difficult or inconvenient. This behavior earns you trust and respect from others and builds a reputation of reliability and honesty.\n\nSupport social justice: Advocate for policies and practices that promote social justice, such as equal access to education, healthcare, and employment opportunities. This can help to address systemic inequalities and promote greater fairness in society.",
+            "snippet": "...ral and ethical values, being accountable for your actions, and doing what is right, even when it's difficult or inconvenient. This behavior earns you trust and respect from others and builds a reputation of reliability and honesty. Support social justice: Adv...",
+            "source": "Social Engg- Updated Unit 1 notes.docx",
+            "chunk_id": 32,
+            "total_chunks": 118,
+            "document_type": "docx",
+            "section_title": null,
+            "score": 0.3769
+          },
+          {
+            "text": "Autoboxing and Autounboxing\n\n\n\nFor writing any java program the most commonly required classes and interfaces are encapsulated in the separate package which is nothing but java.la ng package.\n\n\n\nIt is not required to import java.lang package in our program because it is available by default to every java program.\n\n\n\nThe following are some of important classes present in java.lang package.\n\n1. Object\n\n2. String\n\n3. StringBuffer\n\n4. StringBuilder\n\n5. All wrapper classes\n\n6. Execption API\n\n7. Thread API….etc\n\nWhat is your favorite package?\n\nWhy java.lang is your favorite package?\n\n\n\nIt is not required to import lang package explicitly but the remaining packages we have to import.\n\nJava.lang.Ob ject class:\n\nFor any java object whether it is predefine or customized the most commonly required methods are encapsulated into a separate class which is nothing but object class.\n\n",
+            "snippet": "...ingBuilder 5. All wrapper classes 6. Execption API 7. Thread API….etc What is your favorite package? Why java.lang is your favorite package?  It is not required to import lang package explicitly but the remaining packages we have to import. Java.lang.Ob ject...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 279,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": "Autoboxing and Autounboxing",
+            "score": 0.3285
+          },
+          {
+            "text": "For example, the extent of women's employment is clearly determined in part by government policy to promote or impede women's paid work.\n\nSocial engineering occurs in two forms: large scale and small scale. The debate surrounding these two approaches to the design of social institutions constitutes a fundamental issue in the ethics of science and technology. To what extent is it possible and legitimate for scientific expertise to serve as the basis for social policy and action? Can humans use science to rationally design and successfully implement an enduring society? Different concepts of scientific knowledge and technological action supply different answers to these questions and variously support large scale versus small scale engineering efforts.",
+            "snippet": "...tutes a fundamental issue in the ethics of science and technology. To what extent is it possible and legitimate for scientific expertise to serve as the basis for social policy and action? Can humans use science to rationally design and successfully implement...",
+            "source": "Social Engg- Updated Unit 1 notes.docx",
+            "chunk_id": 2,
+            "total_chunks": 118,
+            "document_type": "docx",
+            "section_title": null,
+            "score": 0.3515
+          }
+        ]
+      }
+    ]
+  },
+  "42894024-92f6-4840-a8d4-d116b858aed3": {
+    "id": "42894024-92f6-4840-a8d4-d116b858aed3",
+    "user_id": "cf323b85-e115-4138-bd3d-a098304892a3",
+    "created_at": "2026-03-21T22:20:22.940168+00:00",
+    "updated_at": "2026-03-21T22:20:43.717343+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "first question",
+        "question": null,
+        "answer": null,
+        "confidence": null,
+        "confidence_reason": "",
+        "sources": [],
+        "requires_escalation": false,
+        "retrieval_score": 0.0,
+        "evidence_chunks": []
+      },
+      {
+        "role": "assistant",
+        "content": "The provided excerpts do not contain any information about a direct question. However, I will attempt to straighten out some situations based on the provided context: Based on the excerpt from Durga Sir Java Complete Notes.pdf, if we want to represent a group of individual objects prior (happening before something else) to processing, then we should go for the Queue interface. The Queue interface methods are: 1. boolean add(Object o); 2. Object poll(); 3. Object remove(); 4. Object peek(); These methods can be used to manage a queue, with add() adding an object to the queue, poll() removing and returning the head element, remove() removing and returning the head element (raising a RuntimeException if the queue is empty), and peek() returning the head element without removal if the queue is empty, or null. This answer does not fully relate to the comparable social engineering contexts.",
+        "question": "first question",
+        "answer": "The provided excerpts do not contain any information about a direct question. However, I will attempt to straighten out some situations based on the provided context: Based on the excerpt from Durga Sir Java Complete Notes.pdf, if we want to represent a group of individual objects prior (happening before something else) to processing, then we should go for the Queue interface. The Queue interface methods are: 1. boolean add(Object o); 2. Object poll(); 3. Object remove(); 4. Object peek(); These methods can be used to manage a queue, with add() adding an object to the queue, poll() removing and returning the head element, remove() removing and returning the head element (raising a RuntimeException if the queue is empty), and peek() returning the head element without removal if the queue is empty, or null. This answer does not fully relate to the comparable social engineering contexts.",
+        "confidence": "none",
+        "confidence_reason": "Very weak similarity or inconsistent evidence.",
+        "sources": [
+          "Durga Sir Java Complete Notes.pdf",
+          "Social Engg- Updated Unit 1 notes.docx"
+        ],
+        "requires_escalation": true,
+        "retrieval_score": 0.2939,
+        "evidence_chunks": [
+          {
+            "text": "1)\n\nIf we want to represent a group of individual objects prior (happening before something else) to processing then we should go for Queue interface.\n\nDiagram:\n\n2)\n\nUsually Queue follows first in first out order\n\nbut based on our requirement we can implement our own order also.\n\n3)\n\nFrom 1.5v onwards LinkedList also implements Queue interface.\n\n383\n\n4)\n\nLinkedList based implementation of Queue always follows first in first out order.\n\nQueue interface methods:\n\n1)\n\nboolean after(Object o);\n\n\n\nTo add an object to the Queue.\n\n2)\n\nObject poll() ;\n\n\n\nTo remove and return head element\n\nof the Queue, if Queue is empty then we will get null.\n\n3)\n\nObject remove();\n\n\n\nTo remove and return head element of the Queue. If Queue is empty then this method raises Runtime Exception saying NoSuchElementException.\n\n4)\n\nObject peek();\n\n\n\nTo return head element of the\n\nQueue without removal, if Queue is empty this method returns null.\n\n5)",
+            "snippet": "...n we should go for Queue interface. Diagram: 2) Usually Queue follows first in first out order but based on our requirement we can implement our own order also. 3) From 1.5v onwards LinkedList also implements Queue interface. 383 4) LinkedList based implementa...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 427,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": null,
+            "score": 0.2939
+          },
+          {
+            "text": "In general, a mission statement defines what an organization is currently doing, while a vision statement is basically the ultimate goal of what they'd like to accomplish. The mission is what people do in order to achieve the vision. It is the how (mission) versus the why (vision).\n\nThe dominant values in our community, society, and world are shaped by human beings, and can be changed by people of good will to better meet the needs of all human beings on earth. Just as people are creations of given social conditions and values, these same social conditions and values are shaped and changed by human beings, by their organized activity. For these reasons it is essential to envision different social conditions that would better meet the needs of all human beings and create a more compassionate and humane world. We need to ask the question: “What does it take to develop a stable set of repeatable conditions whereby all human beings have access to fulfilling, caring, meaningful, empowered, balanced lives?”",
+            "snippet": "...and create a more compassionate and humane world. We need to ask the question: “What does it take to develop a stable set of repeatable conditions whereby all human beings have access to fulfilling, caring, meaningful, empowered, balanced lives?”",
+            "source": "Social Engg- Updated Unit 1 notes.docx",
+            "chunk_id": 57,
+            "total_chunks": 118,
+            "document_type": "docx",
+            "section_title": null,
+            "score": 0.204
+          },
+          {
+            "text": "Output:\n\nCompile time error.\n\nCall to this must be first statement in constructor\n\n200\n\nCase 3:\n\nWe can use super() (or) this() only in side constructor. If we are using anywhere else we will get compile time error.\n\nExample:\n\nclass Test\n\n{\n\npublic void methodOne()\n\n{\n\nsuper();\n\n}\n\n}\n\nOutput:\n\nCompile time error.\n\nCall to super must be first statement in constructor\n\n\n\nThat is we can call a constructor directly from another constructor only.\n\nDiagram:\n\nExample:\n\nsuper(),this()\n\nsuper, this\n\n1. These are constructors calls.\n\n1. These are keywords which can be used to\ncall parent class and current class instance\nmembers.\n\n2. We should use only\ninside constructors.\n\n2. We can use anywhere except static area.\n\nExample:\n\nclass Test\n\n{\n\npublic static void main(String[] args)\n\n{\n\nSystem.out.println(super.hashCode());\n\n}\n\n}\n\nOutput:\n\nCompile time error.\n\nNon - static variable super cannot be referenced from a\n\nstatic context.\n\n201\n\nOverloaded constructors:\n\n",
+            "snippet": "Output: Compile time error. Call to this must be first statement in constructor 200 Case 3: We can use super() (or) this() only in side constructor. If we are using anywhere else we will get compile time error. Example: class Test { public void methodOne() { s...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 217,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": null,
+            "score": 0.2125
+          }
+        ]
+      }
+    ]
+  },
+  "8509787a-bdd8-4539-bb81-ecef37300e5f": {
+    "id": "8509787a-bdd8-4539-bb81-ecef37300e5f",
+    "user_id": "cf323b85-e115-4138-bd3d-a098304892a3",
+    "created_at": "2026-03-21T22:20:43.739997+00:00",
+    "updated_at": "2026-03-21T22:21:04.136378+00:00",
+    "messages": [
+      {
+        "role": "user",
+        "content": "second thread",
+        "question": null,
+        "answer": null,
+        "confidence": null,
+        "confidence_reason": "",
+        "sources": [],
+        "requires_escalation": false,
+        "retrieval_score": 0.0,
+        "evidence_chunks": []
+      },
+      {
+        "role": "assistant",
+        "content": "The question is not fully answered by the provided context.",
+        "question": "second thread",
+        "answer": "The question is not fully answered by the provided context.",
+        "confidence": "low",
+        "confidence_reason": "Evidence is relevant, but similarity is still limited.",
+        "sources": [
+          "Durga Sir Java Complete Notes.pdf"
+        ],
+        "requires_escalation": true,
+        "retrieval_score": 0.4367,
+        "evidence_chunks": [
+          {
+            "text": "{\n\nfor(int i=0;i<10;i++)\n\n{\n\nSystem.out.println(\"child thread\");\n\n}\n\n}\n\n}\n\nclass ThreadPriorityDemo\n\n{\n\npublic static void main(String[] args)\n\n{\n\nMyThread t=new MyThread();\n\n//t.setPriority(10);\n\n1\n\nt.start();\n\nfor(int i=0;i<10;i++)\n\n{\n\nSystem.out.println(\"main thread\");\n\n}\n\n}\n\n}\n\n\n\nIf we are commenting line 1 then both main and child Threads will have the same priority and hence we can’t expect exact execution order.\n\n\n\nIf we are not commenting line 1 then child Thread has the priority 10 and main Thread has the priority 5 hence child Thread will get chance for execution and after completing child Thread main Thread will get the chance in this the output is:\n\nOutput:\n\nchild thread\n\nchild thread\n\nchild thread\n\nchild thread\n\nchild thread\n\nchild thread\n\nchild thread\n\nchild thread\n\n241\n\nchild thread\n\nchild thread\n\nmain thread\n\nmain thread\n\nmain thread\n\nmain thread\n\nmain thread\n\nmain thread\n\nmain thread\n\nmain thread\n\nmain thread\n\nmain thread\n\n",
+            "snippet": "{ for(int i=0;i<10;i++) { System.out.println(\"child thread\"); } } } class ThreadPriorityDemo { public static void main(String[] args) { MyThread t=new MyThread(); //t.setPriority(10); 1 t.start(); for(int i=0;i<10;i++) { System.out.println(\"main thread\"); } }...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 252,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": null,
+            "score": 0.4367
+          },
+          {
+            "text": "int [][]a;\n\nint a[][];\n\nAll are valid.\n\nint[] []a;\n\nint[] a[];\n\nint []a[];\n\nThree dimensional array declaration:\n\nExample:\n\nint[][][] a;\n\nint [][][]a;\n\nint a[][][];\n\nint[] [][]a;\n\nint[] a[][];\n\nAll are valid.\n\nint[] []a[];\n\nint[][] []a;\n\nint[][] a[];\n\nint []a[][];\n\nint [][]a[];\n\nWhich of the following declarations are valid?\n\n1)\n\nint[] a1,b1;//a - 1,b - 1(valid)\n\n2)\n\nint[] a2[],b2;//a - 2,b - 1(valid)\n\n3)\n\nint[] []a3,b3;//a - 2,b - 2(valid)\n\n4)\n\nint[] a,[]b;//C.E:<identifier> expected(invalid)\n\n\n\nIf we want to specify the dimension before the variable that rule is applicable only for the 1 st\n\nvariable. Second variable onwards we can’t apply in the same declaration.\n\n14\n\nExample:\n\nArray construction:\n\nEvery array in java is an object hence we can create by using new operator.\n\nExample:\n\nint[] a=new int[3];\n\nDiagram:\n\n",
+            "snippet": "...fore the variable that rule is applicable only for the 1 st variable. Second variable onwards we can’t apply in the same declaration. 14 Example: Array construction: Every array in java is an object hence we can create by using new operator. Example: int[] a=n...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 17,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": null,
+            "score": 0.2743
+          },
+          {
+            "text": "E: \\ scjp>java CustomizedExceptionDemo 61\n\nException in thread \"main\" TooYoungException: please wait some more time.... u will get best match\n\nat CustomizedExceptionDemo.main(CustomizedEx ceptionDemo.java:21)\n\n2)\n\nE: \\ scjp>java CustomizedExceptionDemo 27\n\nYou will get match details soon by e - mail\n\n3)\n\nE: \\ scjp>java CustomizedExceptionDemo 9\n\nException in thread \"main\" TooOldException: u r age already crossed....no chance of getting married\n\nat Cus tomizedExceptionDemo.main(CustomizedExceptionDemo.java:25)\n\nNote:\n\nIt is highly recommended to maintain our customized exceptions as unchecked by extending RuntimeException.\n\n\n\nWe can catch any Throwable type including Errors also.\n\nExample:\n\nTop - 10 Exceptions:\n\n\n\nExceptions are divided into two types. They are:\n\n1)\n\nJVM Exceptions:\n\n2)\n\nProgramatic exceptions:\n\nJVM Exceptions:\n\n",
+            "snippet": "E: \\ scjp>java CustomizedExceptionDemo 61 Exception in thread \"main\" TooYoungException: please wait some more time.... u will get best match at CustomizedExceptionDemo.main(CustomizedEx ceptionDemo.java:21) 2) E: \\ scjp>java CustomizedExceptionDemo 27 You will...",
+            "source": "Durga Sir Java Complete Notes.pdf",
+            "chunk_id": 178,
+            "total_chunks": 507,
+            "document_type": "pdf",
+            "section_title": null,
+            "score": 0.3193
+          }
+        ]
+      }
+    ]
+  }
+}

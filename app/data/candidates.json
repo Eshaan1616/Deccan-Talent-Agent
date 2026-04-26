@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sample-candidate-1",
+    "name": "Asha Rao",
+    "skills": [
+      "python",
+      "fastapi",
+      "sql",
+      "docker",
+      "aws"
+    ],
+    "experience": 4
+  },
+  {
+    "id": "sample-candidate-2",
+    "name": "Ben Lee",
+    "skills": [
+      "javascript",
+      "typescript",
+      "react",
+      "node"
+    ],
+    "experience": 3
+  },
+  {
+    "id": "sample-candidate-3",
+    "name": "Maya Singh",
+    "skills": [
+      "python",
+      "machine learning",
+      "nlp",
+      "sql"
+    ],
+    "experience": 2
+  }
+]

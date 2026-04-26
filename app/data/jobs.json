@@ -1,0 +1,38 @@
+[
+  {
+    "id": "52c237f7-cef1-4490-ad1e-6b0351070e71",
+    "role": "Backend Engineer",
+    "skills": [
+      "python",
+      "fastapi",
+      "sql",
+      "aws",
+      "docker"
+    ],
+    "experience_required": 3
+  },
+  {
+    "id": "aefd658b-bce8-4162-886d-c8c614be0c5f",
+    "role": "Backend Engineer",
+    "skills": [
+      "python",
+      "fastapi",
+      "sql",
+      "aws",
+      "docker"
+    ],
+    "experience_required": 3
+  },
+  {
+    "id": "3948fc4d-ff5c-41c0-aea9-66d348e019b6",
+    "role": "Backend Engineer",
+    "skills": [
+      "python",
+      "fastapi",
+      "sql",
+      "aws",
+      "docker"
+    ],
+    "experience_required": 3
+  }
+]
